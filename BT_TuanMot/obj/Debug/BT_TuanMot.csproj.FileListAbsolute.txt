@@ -1,0 +1,10 @@
+D:\thi\lap trinh windows\BT_TuanMot\BT_TuanMot\bin\Debug\BT_TuanMot.exe.config
+D:\thi\lap trinh windows\BT_TuanMot\BT_TuanMot\bin\Debug\BT_TuanMot.exe
+D:\thi\lap trinh windows\BT_TuanMot\BT_TuanMot\bin\Debug\BT_TuanMot.pdb
+D:\thi\lap trinh windows\BT_TuanMot\BT_TuanMot\obj\Debug\BT_TuanMot.csproj.AssemblyReference.cache
+D:\thi\lap trinh windows\BT_TuanMot\BT_TuanMot\obj\Debug\BT_TuanMot.Properties.Resources.resources
+D:\thi\lap trinh windows\BT_TuanMot\BT_TuanMot\obj\Debug\BT_TuanMot.PT2.resources
+D:\thi\lap trinh windows\BT_TuanMot\BT_TuanMot\obj\Debug\BT_TuanMot.csproj.GenerateResource.cache
+D:\thi\lap trinh windows\BT_TuanMot\BT_TuanMot\obj\Debug\BT_TuanMot.csproj.CoreCompileInputs.cache
+D:\thi\lap trinh windows\BT_TuanMot\BT_TuanMot\obj\Debug\BT_TuanMot.exe
+D:\thi\lap trinh windows\BT_TuanMot\BT_TuanMot\obj\Debug\BT_TuanMot.pdb
